@@ -1,0 +1,183 @@
+:root {
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --ink: #16213e;
+  --muted: #5b6478;
+  --accent: #2f4bff;
+  --accent-dark: #1d34d1;
+  --line: #dde2ec;
+  --ok: #1fa971;
+  --radius: 14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo { font-family: "Bricolage Grotesque", system-ui, sans-serif; line-height: 1.15; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* ---------- En-tête ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem clamp(1rem, 5vw, 4rem);
+  background: rgba(243, 245, 249, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.logo { font-weight: 800; font-size: 1.25rem; }
+.nav { display: flex; align-items: center; gap: clamp(0.75rem, 2.5vw, 2rem); }
+.nav a:not(.btn) { color: var(--muted); font-weight: 500; }
+.nav a:not(.btn):hover { color: var(--ink); }
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 500;
+  border: 2px solid var(--accent);
+  transition: background 0.2s, color 0.2s;
+}
+.btn:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.btn-small { padding: 0.5rem 1.1rem; font-size: 0.95rem; }
+.btn-outline { background: transparent; color: var(--accent); }
+.btn-outline:hover { background: var(--accent); color: #fff; }
+.btn-light { background: #fff; color: var(--ink); border-color: #fff; overflow-wrap: anywhere; }
+.btn-light:hover { background: transparent; color: #fff; border-color: #fff; }
+
+/* ---------- Sections ---------- */
+main > section { padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 5vw, 4rem); }
+.section { max-width: 1100px; margin-inline: auto; }
+.section h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 0.5rem; }
+.intro { color: var(--muted); margin-bottom: 2rem; max-width: 60ch; }
+
+/* ---------- Hero ---------- */
+.hero { max-width: 1100px; margin-inline: auto; }
+.status {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  padding: 0.4rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.9rem; font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+.dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--ok);
+  animation: pulse 2s ease-out infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(31, 169, 113, 0.5); }
+  100% { box-shadow: 0 0 0 10px rgba(31, 169, 113, 0); }
+}
+.hero h1 { font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 800; letter-spacing: -0.03em; max-width: 14ch; }
+.lead { margin-top: 1.25rem; font-size: 1.15rem; color: var(--muted); max-width: 52ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+.portrait { justify-self: end; width: 100%; max-width: 380px; }
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 24px;
+  border: 6px solid var(--surface);
+  box-shadow: 0 20px 40px rgba(22, 33, 62, 0.18);
+}
+
+.stats {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  margin-top: 4rem;
+  border-top: 1px solid var(--line);
+}
+.stats div { padding: 1.5rem 1rem 0 0; display: flex; flex-direction: column-reverse; }
+.stats dd { font-family: "Bricolage Grotesque", sans-serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; color: var(--accent); }
+.stats dt { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- Compétences ---------- */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+.skills li {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+.icon {
+  display: grid; place-items: center;
+  width: 48px; height: 48px;
+  background: var(--bg);
+  border-radius: 12px;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+.skills h3 { font-size: 1.25rem; margin-bottom: 0.4rem; }
+.skills p { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- Philosophie ---------- */
+.philosophy { text-align: center; }
+blockquote { max-width: 40rem; margin: 1.5rem auto 0; }
+blockquote p {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  line-height: 1.4;
+}
+blockquote footer { margin-top: 1rem; color: var(--muted); }
+
+/* ---------- Projets ---------- */
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.project h3 { font-size: 1.25rem; margin: 1rem 0 0.4rem; }
+.project p { color: var(--muted); font-size: 0.95rem; }
+.thumb { aspect-ratio: 16 / 10; border-radius: var(--radius); }
+.thumb-a { background: linear-gradient(135deg, #2f4bff, #8fa0ff); }
+.thumb-b { background: linear-gradient(135deg, #16213e, #4a5a8c); }
+.thumb-c { background: linear-gradient(135deg, #1fa971, #9be3c3); }
+
+/* ---------- Contact ---------- */
+.contact {
+  background: var(--ink);
+  color: #fff;
+  text-align: center;
+}
+.contact h2 { font-size: clamp(1.8rem, 4vw, 2.75rem); margin-bottom: 0.75rem; }
+.contact p { max-width: 50ch; margin: 0 auto 2rem; color: #c3cadb; }
+
+/* ---------- Pied de page ---------- */
+.site-footer { padding: 1.5rem; text-align: center; font-size: 0.9rem; color: var(--muted); }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 800px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .portrait { order: -1; justify-self: start; max-width: 260px; }
+}
+
+@media (max-width: 640px) {
+  .nav a:not(.btn) { display: none; }
+  .stats { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dot { animation: none; }
+}
