@@ -1,81 +1,76 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Me contacter</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Me contacter – Christian Bakemo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-  <body>
-    <header>
-      <nav>
-        <a href="index.html" target="_blank" >acceuil</a>
-        <a href="apropos.html" target="_blank">a propos</a>
-        <a href="mesprojets.html" target="_blank">mes projets</a>
-        <a href="contact.html" target="_blank">contact</a>
-      </nav>
-    </header>
-    <main>
-      <section class="ulcont">
-        <h1>📍Kinshasa, RDC</h1>
-       <h2>Email : makarideparischristian@gmail.com</h2>
-       <h2>Téléphone : +243903054812</h2>
-       <h2>Réseaux :</h2>
-        <ul class="contul">
-          <li><p>Facebook : Makarideparis</p></li>
-          <li>        
-            <p>Instagram : Makarideparis</p>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Mon Portfolio</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="projets.html">Projets</a>
+      <a href="contact.html" class="btn btn-small">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ulcont">
+      <h1>Me contacter</h1>
+      <p>📍 Kinshasa, RDC</p>
+
+      <h2>Coordonnées directes</h2>
+      <p>Email : <a href="mailto:makarideparischristian@gmail.com">makarideparischristian@gmail.com</a></p>
+      <p>Téléphone : <a href="tel:+243903054812">+243 903 054 812</a></p>
+
+      <h2>Réseaux sociaux</h2>
+      <ul class="contul">
+        <li>
+          <a href="https://www.facebook.com/makari.deparris">Facebook : Makarideparis</a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/makarideparis/">Instagram : Makarideparis</a>
+        </li>
+        <li>
+          <span>LinkedIn : Christian Bakemo Wangondola</span>
+        </li>
+      </ul>
+
+      <h2>À remplir</h2>
+      <form action="contact.html" method="post">
+        <ul class="ulcont">
+          <li>
+            <label for="name">Votre nom complet :</label>
+            <input type="text" name="nom" id="name" required placeholder="Votre nom..." class="paddcon">
           </li>
           <li>
-            <p>Linkedln : Christian Bakemo Wangondola</p>
-          </li>
-       </ul>
-      <ul class="ulcont">
-            <li>
-            <a href="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/logo_gmail_lockup_default_2x_r7.png">Gmail</a>
-            </li>
-            <li>
-            <a href="https://www.facebook.com/makari.deparris">Facebook</a>
-            </li>
-            <li>
-            <a href="https://scontent.cdninstagram.com/v/t51.2885-19/420657811_772195811594057_3833349198639756588_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=67jQR1ztsCQQ7kNvwFxyRTO&_nc_oc=AdqXApkH9QYb7DoQWum9Ub5Wdu-6fVVPDcYR82hee-QOHjdBJwt6pZ_wKOAk6kyrsZ8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7baaf&oh=00_AQHvncxXqRogSYMuIuVgJvR0RY90RZDrFxTKXMV7WJW52g&oe=6A7768D2">Instagram</a>
-            </li> 
-        </ul>
-       <h2>À remplir :</h2>
-        <form action="contact.html" method="post">
-          <ul class="ulcont">
-            <li>
-            <label for="name" >Votre nom complet :</label>
-            </li>
-            <li>
-            <input type="text" name="nom" id="name" required placeholder="votre nom..." class="paddcon">
-            </li>
-          <li>
-          <label for="téléphone">Votre numéro de téléphone :</label>
+            <label for="telephone">Votre numéro de téléphone :</label>
+            <input type="tel" name="telephone" id="telephone" required placeholder="Votre numéro..." class="paddcon">
           </li>
           <li>
-        <input type="tel" id="téléphone" required placeholder="votre numéro..." class="paddcon">
+            <label for="email">Votre adresse Email :</label>
+            <input type="email" name="email" id="email" required placeholder="Votre email..." class="paddcon">
           </li>
           <li>
-          <label for="Email">Votre adresse Email...</label>
+            <label for="message">Votre message :</label>
+            <textarea name="message" id="message" rows="4" required placeholder="Comment puis-je vous aider ?" class="paddcon"></textarea>
           </li>
           <li>
-          <input type="email" id="Email" required placeholder="votre email..." class="paddcon">
-          </li>
-          <li>
-          <label for="message">Votre message :</label>
-          </li>
-          <li>
-          <input type="text" name="message" id="message" required placeholder="comment puis-je vous aider ?" class="paddcon">
-          </li>
-          <li>
-          <button type="submit" class="b-cont">Envoyer</button>
+            <button type="submit" class="b-cont">Envoyer</button>
           </li>
         </ul>
-        </form>
-      </section>  
-    </main>
-    <footer>
-    </footer>
-  </body>
-  </html>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 Mon Portfolio – Tous droits réservés – Kadea Academy
+  </footer>
+</body>
+</html>
