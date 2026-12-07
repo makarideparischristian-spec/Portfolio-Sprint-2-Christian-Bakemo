@@ -12,31 +12,31 @@
 </head>
 <body>
   <header class="site-header">
-    <a href="#accueil" class="logo">Mon Portfolio</a>
+    <a href="index.html" class="logo">Mon Portfolio</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="#accueil">Accueil</a>
-      <a href="#competences">Compétences</a>
-      <a href="#projets">Projets</a>
-      <a href="#contact" class="btn btn-small">Me contacter</a>
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="projets.html">Projets</a>
+      <a href="contact.html" class="btn btn-small">Contact</a>
     </nav>
   </header>
 
   <main>
     <section id="accueil" class="hero">
       <div class="hero-grid">
-      <div class="hero-text">
-      <p class="status"><span class="dot" aria-hidden="true"></span>Disponible pour des projets</p>
-      <h1>Bonjour, je suis Christian</h1>
-      <p class="lead">Développeur web en formation, passionné par la création de sites et d’applications modernes.</p>
-      <div class="actions">
-        <a href="#projets" class="btn">Voir mes projets</a>
-        <a href="#contact" class="btn btn-outline">Me contacter</a>
-      </div>
-      </div>
+        <div class="hero-text">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Disponible pour des projets</p>
+          <h1>Bonjour, je suis Christian</h1>
+          <p class="lead">Développeur web en formation, passionné par la création de sites et d’applications modernes.</p>
+          <div class="actions">
+            <a href="projets.html" class="btn">Voir mes projets</a>
+            <a href="contact.html" class="btn btn-outline">Me contacter</a>
+          </div>
+        </div>
 
-      <figure class="portrait">
-        <img src="WhatsApp Image 2026-11-26 at 14.18.51.jpeg" alt="Portrait de Christian Bakemo en chemise blanche" width="750" height="1000">
-      </figure>
+        <figure class="portrait">
+          <img src="portrait-christian.jpeg" alt="Portrait de Christian Bakemo en chemise blanche" width="750" height="1000">
+        </figure>
       </div>
 
       <dl class="stats">
@@ -47,25 +47,26 @@
     </section>
 
     <section id="competences" class="section">
+      <p class="eyebrow">Savoir-faire</p>
       <h2>Mes compétences</h2>
       <p class="intro">Les outils et les langages que j’utilise pour donner vie à mes idées.</p>
       <ul class="skills">
-        <li>
+        <li class="skill-card">
           <span class="icon" aria-hidden="true">📦</span>
           <h3>HTML</h3>
           <p>Structure sémantique et propre des pages web.</p>
         </li>
-        <li>
+        <li class="skill-card">
           <span class="icon" aria-hidden="true">🎨</span>
           <h3>CSS</h3>
           <p>Mise en forme, habillage et design responsive.</p>
         </li>
-        <li>
+        <li class="skill-card">
           <span class="icon" aria-hidden="true">⚡</span>
           <h3>JavaScript</h3>
           <p>Création d’interactivité et dynamique d’interface.</p>
         </li>
-        <li>
+        <li class="skill-card">
           <span class="icon" aria-hidden="true">🌿</span>
           <h3>Git</h3>
           <p>Gestion de versions et travail collaboratif.</p>
@@ -74,29 +75,31 @@
     </section>
 
     <section class="section philosophy">
+      <p class="eyebrow">Valeurs</p>
       <h2>Ma philosophie</h2>
       <blockquote>
         <p>« Le code est de la poésie : chaque ligne raconte une histoire. »</p>
-        <footer>Christian Bakemo</footer>
+        <cite>Christian Bakemo</cite>
       </blockquote>
     </section>
 
     <section id="projets" class="section">
+      <p class="eyebrow">Réalisations</p>
       <h2>Projets récents</h2>
       <p class="intro">Une sélection de travaux d’intégration web récents.</p>
       <div class="projects">
         <article class="project">
-          <div class="thumb thumb-a" role="img" aria-label="Illustration du projet Landing Page SaaS"></div>
+          <div class="thumb thumb-a" aria-hidden="true"></div>
           <h3>Landing Page SaaS</h3>
           <p>Page de présentation avec animations CSS et formulaire de capture.</p>
         </article>
         <article class="project">
-          <div class="thumb thumb-b" role="img" aria-label="Illustration du projet To-Do App"></div>
+          <div class="thumb thumb-b" aria-hidden="true"></div>
           <h3>To-Do App</h3>
           <p>Application de gestion de tâches avec stockage local et interactions.</p>
         </article>
         <article class="project">
-          <div class="thumb thumb-c" role="img" aria-label="Illustration du projet Portfolio personnel"></div>
+          <div class="thumb thumb-c" aria-hidden="true"></div>
           <h3>Portfolio personnel</h3>
           <p>Ce portfolio, conçu et codé de zéro pour présenter mes compétences.</p>
         </article>
@@ -104,6 +107,7 @@
     </section>
 
     <section id="contact" class="contact">
+      <span class="badge">Contact</span>
       <h2>Travaillons ensemble</h2>
       <p>Vous avez un projet ? Je suis disponible pour des collaborations, des stages ou des alternances.</p>
       <a href="mailto:makarideparischristian@gmail.com" class="btn btn-light">✉️ makarideparischristian@gmail.com</a>
